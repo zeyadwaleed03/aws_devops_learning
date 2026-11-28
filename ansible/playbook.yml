@@ -105,7 +105,7 @@
       become: true
       command:
         chdir: "{{ app_dest }}"
-        cmd: docker compose pull app1 app2 app3
+        cmd: docker compose pull
     - name: Start application services
       become: true
       command:
