@@ -1,19 +1,19 @@
 services:
   app1:
-    image: zeyadwaleed03/myapp
+    image: zeyadwaleed2003/myapp
     restart: unless-stopped
     environment:
       - APP_NAME=APP1
       - PORT=8081
   app2:
-    image: zeyadwaleed03/myapp
+    image: zeyadwaleed2003/myapp
     restart: unless-stopped
     environment:
       - APP_NAME=APP2
       - PORT=8082
 
   app3:
-    image: zeyadwaleed03/myapp
+    image: zeyadwaleed2003/myapp
     restart: unless-stopped
     environment:
       - APP_NAME=APP3
