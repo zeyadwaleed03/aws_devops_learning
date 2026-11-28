@@ -2,6 +2,13 @@
   name: "Install docker on EC2 instance"
   hosts: server
   become: true
+  gather_facts: false
+  pre_tasks:
+    - name: Wait for EC2 to become reachable over SSH
+      wait_for_connection:
+        delay: 10
+        sleep: 10
+        timeout: 600
   tasks:
     - name: Update apt
       apt:
